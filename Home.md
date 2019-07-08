@@ -1,4 +1,4 @@
->>>> LairBnB heroku link goes here <<<<
+LairBnB heroku link goes here
  
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
