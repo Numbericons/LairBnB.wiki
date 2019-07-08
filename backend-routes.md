@@ -2,7 +2,6 @@
 
 ### session
 * POST /api/session - log in
-* DELETE /api/session - log out
 
 ### users
 * GET /api/users
